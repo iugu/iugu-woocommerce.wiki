@@ -1,4 +1,4 @@
-## 1.0.11 - TBA
+## 1.0.11 - 2017/11/29
 * **Melhoria**: Erros da API da iugu agora são exibidos na página do checkout em vez do antigo erro padrão de pagamento, que dizia muito sem dizer nada.
 * **Correção**: Plugin não enviava o *Bairro* do cliente, informação obrigatória para a criação de boletos registrados, impedindo a compra.
 
