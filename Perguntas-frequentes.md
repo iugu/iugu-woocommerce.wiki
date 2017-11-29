@@ -4,7 +4,7 @@
 
 ## Do que preciso para utilizar o plugin?
 
-Ver [Requerimentos](#).
+Ver [Requerimentos](https://github.com/iugu/iugu-woocommerce/wiki/Requerimentos).
 
 ## Quais são as tarifas da iugu?
 
