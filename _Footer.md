@@ -1,0 +1,1 @@
+**Colabore com o plugin**: faça o fork do repositório e envie suas pull requests.
