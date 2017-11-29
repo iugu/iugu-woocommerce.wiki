@@ -1,5 +1,5 @@
 ## Canais
-* [ssues no Github](https://github.com/iugu/iugu-woocommerce/issues)
+* [Issues no Github](https://github.com/iugu/iugu-woocommerce/issues)
 * [Fórum de suporte no Wordpress](https://br.wordpress.org/plugins/iugu-woocommerce/)
 * Atendimento da iugu:
   * Chat online: Disponível para clientes iugu em [app.iugu.com](https://app.iugu.com), de segunda à sexta, das 9h às 17h.
