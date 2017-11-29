@@ -7,11 +7,11 @@
 * **Melhoria**: Funcionamento para pessoa jurídica, enviando o nome da empresa.
 
 ## 1.0.9 - 2016/06/18
-* Corrigido o campo de número de telefone.
+* **Correção**: Campo de número de telefone.
 
 ## 1.0.8 - 2016/06/17
 * **Correção**: Suporte para WooCommerce 2.6+.
-* Adicionado suporte para WooCommerce Subscriptions 2.0+.
+* **Novidade**: Suporte para WooCommerce Subscriptions 2.0+.
 * **Correção**: Suporte para assinaturas.
 * **Correção** Exibição de CPF/CPNJ em boletos.
 
