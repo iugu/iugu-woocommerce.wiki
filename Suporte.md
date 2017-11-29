@@ -10,4 +10,5 @@
 2. Copie o log referente ao número do pedido no menu *WooCommerce > Status > Logs*.
 3. Crie um [pastebin](http://pastebin.com) ou um [gist](http://gist.github.com) e salve o log para gerar um link público de compartilhamento.
 
+## Outras dúvidas
 Para dúvidas específicas sobre a iugu, acesse nossa [base de conhecimento](https://support.iugu.com).
