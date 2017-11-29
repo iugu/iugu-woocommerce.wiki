@@ -9,3 +9,5 @@
 1. Na administração do plugin do WooCommerce, acesse as configurações de cartão de crédito ou de boleto da iugu, ative o **Log de depuração** e tente realizar o pagamento novamente. Caso o log já esteja ativado, procure o número do pedido feito pelo comprador.
 2. Copie o log referente ao número do pedido no menu *WooCommerce > Status > Logs*.
 3. Crie um [pastebin](http://pastebin.com) ou um [gist](http://gist.github.com) e salve o log para gerar um link público de compartilhamento.
+
+Para dúvidas específicas sobre a iugu, acesse nossa [base de conhecimento](https://support.iugu.com).
