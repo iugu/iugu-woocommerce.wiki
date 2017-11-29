@@ -1,6 +1,6 @@
 ## Canais
 * [Issues no Github](https://github.com/iugu/iugu-woocommerce/issues)
-* [Fórum de suporte no Wordpress](https://br.wordpress.org/plugins/iugu-woocommerce/)
+* [Fórum de suporte no Wordpress](https://wordpress.org/support/plugin/iugu-woocommerce)
 * Atendimento da iugu:
   * Email: [suporte@iugu.com](mailto:suporte@iugu.com)
   * Chat online: Disponível para clientes iugu em [app.iugu.com](https://app.iugu.com) (seg. à sex., das 9h às 17h).
