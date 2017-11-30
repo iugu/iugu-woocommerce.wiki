@@ -12,7 +12,9 @@ Conheça todas as tarifas da iugu em [iugu.com/precos](https://iugu.com/precos/)
 
 ## É possível utilizar a opção de pagamento recorrente/assinaturas?
 
-Sim, é possível utilizar este plugin para fazer pagamentos recorrentes com o [WooCommerce Subscriptions](https://www.woothemes.com/products/woocommerce-subscriptions/), que permite um maior controle sobre assinaturas dentro da sua loja WooCommerce.
+Sim, é possível utilizar este plugin para fazer pagamentos recorrentes com o [WooCommerce Subscriptions](https://www.woothemes.com/products/woocommerce-subscriptions/).
+
+Note que a integração não é feita com a API de pagamento recorrente da iugu: ela funciona totalmente a partir do WooCommerce Subscriptions, que fornece um controle maior sobre as assinaturas dentro da sua loja WooCommerce.
 
 ## O pedido foi pago e ficou com o status *processando*, e não *concluído*. Isso está certo?
 
