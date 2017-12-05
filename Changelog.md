@@ -1,5 +1,5 @@
 ## 1.0.13 - 2017/12/5
-* **Novidade**: As chamadas de API da iugu agora recebem a versão do plugin utilizada para facilitar o debugging e o suporte.
+* **Novidade**: As chamadas da API da iugu agora identificam o nome e a versão do plugin, o que nos ajuda a entender melhor o uso do **iugu WooCommerce** e facilita o debug.
 
 ## 1.0.11 - 2017/11/29
 * **Melhoria**: Erros da API da iugu agora são exibidos na página do checkout em vez do antigo erro padrão de pagamento, que dizia muito sem dizer nada.
