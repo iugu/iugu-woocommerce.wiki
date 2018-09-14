@@ -14,3 +14,16 @@ Essa funcionalidade, introduzida na versão 2.0 do Woocommerce, permite cancelar
 ## 4. Ative os pagamentos pela iugu ##
 
 Ainda no WordPress, acesse o menu *WooCommerce > Configurações > Finalizar compra* e selecione **iugu - Cartão de crédito** ou **iugu - Boleto bancário**. Marque a caixa de seleção para ativar o(s) método(s) de pagamento que lhe interessa(m) e preencha as opções de **ID da conta** e **API Token** para cada um deles.
+
+## 5. Configure o gatilho de atualização de pagamento ##
+
+Quando sua loja WooCommerce fizer uma venda com boleto, o pedido vai inicialmente ficar em espera, até que o pagamento do boleto seja confirmado, e o pedido possa ser processado para envio. Para que sua loja WooCommerce seja automaticamente notificada pela Iugu que o boleto foi pago, siga os seguintes passos:
+
+* No painel da Iugu, acesse o menu [*Administração > Gatilhos*](https://app.iugu.com/webhooks)
+* Crie um novo gatilho, clicando no +
+* Na URL, informe (onde SUALOJA é o endereço de sua loja virtual):
+      https://SUALOJA/?wc-api=wc_iugu_bank_slip_gateway
+* Autorização pode ficar em branco
+* No último campo, selecionar *Mudança de estado de Fatura*
+
+Após esta configuração ser feita, toda vez que uma confirmação de pagamento ocorrer nos servidores da Iugu, sua loja virtual será notificada e o pedido será atualizado para *Processing*.
