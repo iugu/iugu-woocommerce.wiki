@@ -21,8 +21,9 @@ Quando sua loja WooCommerce fizer uma venda com boleto, o pedido vai inicialment
 
 * No painel da Iugu, acesse o menu [*Administração > Gatilhos*](https://app.iugu.com/webhooks)
 * Crie um novo gatilho, clicando no +
-* Na URL, informe (onde SUALOJA é o endereço de sua loja virtual):
+* Na URL, informe:
       https://SUALOJA/?wc-api=wc_iugu_bank_slip_gateway
+      (onde SUALOJA é o endereço de sua loja virtual)
 * Autorização pode ficar em branco
 * No último campo, selecionar *Mudança de estado de Fatura*
 
