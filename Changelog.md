@@ -1,3 +1,9 @@
+## 2.0.3
+* **Melhoria**: Campo de parcelamento agora precisa ser selecionado a cada recarga de página
+* **Melhoria**: Criação de parâmetro para ligar/desligar envio de emails de cobrança pela Iugu
+* **Correção**: Valor de menor parcela agora pode ser maior do que o do pedido
+* **Correção**: Correção no tratamento de erros no acesso à API Iugu
+
 ## 2.0.1
 * **Melhoria**: Tradução do plugin para o português (PT-BR).
 
